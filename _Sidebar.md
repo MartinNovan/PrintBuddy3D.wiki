@@ -1,1 +1,7 @@
-# [Introduction](https://github.com/MartinNovan/PrintBuddy3D/wiki)
+- ## [Introduction](https://github.com/MartinNovan/PrintBuddy3D/wiki)
+- ## [App usage]()
+    - ### [Test page]()
+- ## [Printer guides]()
+    - ### [Endeaxim assembly guide]()
+- ## [Troubleshooting]()
+    - ### [Test page]()
