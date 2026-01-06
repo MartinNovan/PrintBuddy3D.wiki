@@ -1,2 +1,1 @@
----
 If you encounter any discrepancies, outdated information, or cannot find what you are looking for, please report it on GitHub in the [issues section](https://github.com/MartinNovan/PrintBuddy3D/issues).
