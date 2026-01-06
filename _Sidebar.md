@@ -1,5 +1,5 @@
 ## [Introduction](https://github.com/MartinNovan/PrintBuddy3D/wiki)
-## [App usage](https://github.com/MartinNovan/PrintBuddy3D/wiki/App_usage)
+## [App usage](https://github.com/MartinNovan/PrintBuddy3D/wiki/App%20usage)
 > ### [Test page]()
 ## [Printer guides]()
 > ### [Endeaxim assembly guide]()
