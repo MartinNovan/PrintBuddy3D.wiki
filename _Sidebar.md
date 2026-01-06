@@ -1,1 +1,1 @@
-[Introduction](Home.md)
+[Introduction](https://github.com/MartinNovan/PrintBuddy3D/wiki)
