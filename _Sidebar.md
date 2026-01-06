@@ -1,4 +1,4 @@
-## [Home](https://github.com/MartinNovan/PrintBuddy3D/wiki/Introduction)
+## [Home](https://github.com/MartinNovan/PrintBuddy3D/wiki/Home)
 ## [App usage](https://github.com/MartinNovan/PrintBuddy3D/wiki/App%20usage)
 > ### [Test page]()
 ## [Printer guides]()
