@@ -1,0 +1,40 @@
+[
+  {
+    "Title": "Home",
+    "Icon": "Home",
+    "Page": "Home"
+  },
+  {
+    "Title": "App usage",
+    "Icon": "Application",
+    "Page": "App_usage",
+    "Children": [
+      {
+        "Title": "Test Page",
+        "Page": "App_usage‐Test_page"
+      }
+    ]
+  },
+  {
+    "Title": "Printer guides",
+    "Icon": "Printer3d",
+    "Page": "Printer_guides",
+    "Children": [
+      {
+        "Title": "Endeaxim-3",
+        "Page": "Printer_guides‐Endeaxim‐3"
+      }
+    ]
+  },
+  {
+    "Title": "Troubleshooting",
+    "Icon": "Printer3d",
+    "Page": "Troubleshooting",
+    "Children": [
+      {
+        "Title": "Test_page",
+        "Page": "Troubleshooting‐Test_page"
+      }
+    ]
+  }
+]
