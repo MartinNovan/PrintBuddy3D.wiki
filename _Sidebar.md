@@ -2,6 +2,6 @@
 ## [App usage](https://github.com/MartinNovan/PrintBuddy3D/wiki/App%20usage)
 > ### [Test page](https://github.com/MartinNovan/PrintBuddy3D/wiki/App-usage-Test-page)
 ## [Printer guides](https://github.com/MartinNovan/PrintBuddy3D/wiki/Printer%20guides)
-> ### [Endeaxim-3 assembly guide](https://github.com/MartinNovan/PrintBuddy3D/wiki/Endeaxim-3-assembly-guide)
+> ### [Endeaxim-3 assembly guide](https://github.com/MartinNovan/PrintBuddy3D/wiki/Printer-guides-Endeaxim-3-assembly-guide)
 ## [Troubleshooting](https://github.com/MartinNovan/PrintBuddy3D/wiki/Troubleshooting)
 > ### [Test page](https://github.com/MartinNovan/PrintBuddy3D/wiki/Troubleshooting-Test-page)
