@@ -12,6 +12,10 @@
       {
         "Title": "Test Page",
         "Page": "App_usage‐Test_page"
+      },
+      {
+        "Title": "Test Page 2",
+        "Page": "App_usage/App_usage‐Test_page2"
       }
     ]
   },
