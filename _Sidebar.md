@@ -1,8 +1,8 @@
-## [Home](./Home.md)
-## [App usage](./App_usage/App_usage.md)
-> ### [Test page](./App_usage/App_usage‐Test_page.md)
-> ### [Test page 2](./App_usage/App_usage‐Test_page2.md)
-## [Printer guides](./Printer_guides/Printer_guides.md)
-> ### [Endeaxim-3 assembly guide](./Printer_guides/Printer_guides‐Endeaxim‐3.md)
-## [Troubleshooting](./Troubleshooting/Troubleshooting.md)
-> ### [Test page](./Troubleshooting/Troubleshooting‐Test_page.md)
+## [[Home]]
+## [[App_usage|App usage]]
+> ### [[App_usage‐Test_page|Test page]]
+> ### [[App_usage‐Test_page2|Test page 2]]
+## [[Printer_guides|Printer guides]]
+> ### [[Printer_guides‐Endeaxim‐3|Endeaxim-3 assembly guide]]
+## [[Troubleshooting]]
+> ### [[Troubleshooting‐Test_page|Test page]]
