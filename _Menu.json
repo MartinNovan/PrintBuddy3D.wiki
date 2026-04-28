@@ -7,11 +7,11 @@
   {
     "Title": "App usage",
     "Icon": "Application",
-    "Page": "App_usage",
+    "Page": "App_usage/App_usage",
     "Children": [
       {
         "Title": "Test Page",
-        "Page": "App_usage‐Test_page"
+        "Page": "App_usage/App_usage‐Test_page"
       },
       {
         "Title": "Test Page 2",
@@ -22,22 +22,22 @@
   {
     "Title": "Printer guides",
     "Icon": "Printer3d",
-    "Page": "Printer_guides",
+    "Page": "Printer_guides/Printer_guides",
     "Children": [
       {
         "Title": "Endeaxim-3",
-        "Page": "Printer_guides‐Endeaxim‐3"
+        "Page": "Printer_guides/Printer_guides‐Endeaxim‐3"
       }
     ]
   },
   {
     "Title": "Troubleshooting",
     "Icon": "Screwdriver",
-    "Page": "Troubleshooting",
+    "Page": "Troubleshooting/Troubleshooting",
     "Children": [
       {
         "Title": "Test page",
-        "Page": "Troubleshooting‐Test_page"
+        "Page": "Troubleshooting/Troubleshooting‐Test_page"
       }
     ]
   }
