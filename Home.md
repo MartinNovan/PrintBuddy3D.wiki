@@ -6,8 +6,8 @@
 > [!NOTE]
 > Test if callout works
 
-[ ] Test if check box works
-[x] Test if check box works
+- [ ] Test if check box works
+- [x] Test if check box works
 
 1. Test if numbering works
 2. Test if numbering works
